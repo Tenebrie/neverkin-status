@@ -12,7 +12,7 @@
     "uptimeYear": "99.59%",
     "time": 716,
     "timeDay": 650,
-    "timeWeek": 671,
+    "timeWeek": 670,
     "timeMonth": 634,
     "timeYear": 716,
     "dailyMinutesDown": {
@@ -33,7 +33,7 @@
     "uptimeYear": "99.59%",
     "time": 435,
     "timeDay": 419,
-    "timeWeek": 441,
+    "timeWeek": 446,
     "timeMonth": 404,
     "timeYear": 435,
     "dailyMinutesDown": {
@@ -76,7 +76,7 @@
     "uptimeYear": "99.59%",
     "time": 342,
     "timeDay": 409,
-    "timeWeek": 422,
+    "timeWeek": 431,
     "timeMonth": 382,
     "timeYear": 342,
     "dailyMinutesDown": {
@@ -89,21 +89,21 @@
     "url": "https://app.neverkin.com/orpheus/health",
     "icon": "https://icons.duckduckgo.com/ip3/app.neverkin.com.ico",
     "slug": "mcp-server",
-    "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.59%",
+    "status": "up",
+    "uptime": "99.50%",
+    "uptimeDay": "74.85%",
+    "uptimeWeek": "96.41%",
+    "uptimeMonth": "99.17%",
+    "uptimeYear": "99.50%",
     "time": 344,
     "timeDay": 364,
-    "timeWeek": 400,
+    "timeWeek": 390,
     "timeMonth": 376,
     "timeYear": 344,
     "dailyMinutesDown": {
       "2026-08-02": 1113,
       "2026-08-01": 609,
-      "2026-12-19": 0
+      "2026-12-19": 362
     }
   },
   {
@@ -119,7 +119,7 @@
     "uptimeYear": "97.49%",
     "time": 755,
     "timeDay": 672,
-    "timeWeek": 724,
+    "timeWeek": 723,
     "timeMonth": 660,
     "timeYear": 755,
     "dailyMinutesDown": {
@@ -146,7 +146,7 @@
     "uptimeYear": "97.49%",
     "time": 456,
     "timeDay": 512,
-    "timeWeek": 451,
+    "timeWeek": 448,
     "timeMonth": 424,
     "timeYear": 456,
     "dailyMinutesDown": {
@@ -200,7 +200,7 @@
     "uptimeYear": "97.49%",
     "time": 377,
     "timeDay": 360,
-    "timeWeek": 424,
+    "timeWeek": 430,
     "timeMonth": 400,
     "timeYear": 377,
     "dailyMinutesDown": {
@@ -220,11 +220,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.staging.neverkin.com.ico",
     "slug": "mcp-server-staging",
     "status": "up",
-    "uptime": "97.47%",
+    "uptime": "97.48%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.47%",
+    "uptimeYear": "97.48%",
     "time": 352,
     "timeDay": 441,
     "timeWeek": 432,
